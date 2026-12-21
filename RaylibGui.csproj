@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <PackageId>RaylibGui</PackageId>
+    <Version>1.0.1</Version>
+    <Authors>Andrii Hataniuk</Authors>
+    <Description>Lightweight C# GUI wrapper for raylib with screens, layout, styling, and rendering pipelines.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/MegaTron443/RaylibGui</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>raylib;gui;ui;gamedev;csharp;dotnet</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <None Include="LICENSE" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Raylib-cs" Version="4.2.0" />
+  </ItemGroup>
+
+</Project>
